@@ -73,43 +73,43 @@ Understand the business requirements, project scope, architecture, and overall i
 
 Create the Microsoft Fabric workspace and configure the required Lakehouse, Warehouse, Dataflow Gen2, and Pipeline components.
 
-[Watch Module 02 – Workspace Setup](PASTE_MODULE_02_YOUTUBE_LINK_HERE)
+[Watch Module 02 – Workspace Setup](https://youtu.be/XpBdKWQVdu4?si=7pJgM8RVoAMGx32K)
 
 ### Module 03 – ADLS Gen2 to Fabric Lakehouse | Bronze Layer
 
 Connect Azure Data Lake Storage Gen2 with Microsoft Fabric and ingest the healthcare CSV files into the Bronze Lakehouse.
 
-[Watch Module 03 – Bronze Layer Ingestion](PASTE_MODULE_03_YOUTUBE_LINK_HERE)
+[Watch Module 03 – Bronze Layer Ingestion](https://youtu.be/xzG721jrzAQ?si=uRS-y1hSVMBBxMKf)
 
 ### Module 04 – Dataflow Gen2 | Data Cleaning & Transformation
 
 Use Microsoft Fabric Dataflow Gen2 to clean, validate, and transform the raw healthcare data.
 
-[Watch Module 04 – Dataflow Gen2](PASTE_MODULE_04_YOUTUBE_LINK_HERE)
+[Watch Module 04 – Dataflow Gen2](https://youtu.be/GE9j_1Ml2no?si=s_Bg9I_PWLGp_63y)
 
 ### Module 05 – Silver Layer | Medallion Architecture
 
 Load the cleaned and validated data into the Silver Lakehouse tables.
 
-[Watch Module 05 – Silver Layer](PASTE_MODULE_05_YOUTUBE_LINK_HERE)
+[Watch Module 05 – Silver Layer](https://youtu.be/29A5OcSm-Do?si=HyQCrZqolr1szE0E)
 
 ### Module 06 – Fabric Warehouse | Gold Layer
 
 Build the Gold layer reporting tables in Fabric Warehouse using the cleaned Silver layer data.
 
-[Watch Module 06 – Gold Layer](PASTE_MODULE_06_YOUTUBE_LINK_HERE)
+[Watch Module 06 – Gold Layer](https://youtu.be/A5DIdJYGqmU?si=Lq6gScJhq_B62EL_)
 
 ### Module 07 – Master Pipeline & Semantic Model
 
 Create the master pipeline for end-to-end orchestration and build the semantic model for reporting.
 
-[Watch Module 07 – Pipeline & Semantic Model](PASTE_MODULE_07_YOUTUBE_LINK_HERE)
+[Watch Module 07 – Pipeline & Semantic Model](https://youtu.be/-o0MZuLEY4o?si=Lq-OraePoJRX5HOV)
 
 ### Module 08 – DAX Measures & Power BI Healthcare Dashboard
 
 Create DAX measures and develop the final interactive Healthcare Analytics Dashboard using Power BI.
 
-[Watch Module 08 – Power BI Dashboard](PASTE_MODULE_08_YOUTUBE_LINK_HERE)
+[Watch Module 08 – Power BI Dashboard](https://youtu.be/WfPzpiHfLCw?si=mruApkAc6Q6I7aBm)
 
 ## Gold Layer – Dimensional Model
 
