@@ -59,9 +59,6 @@ The project uses four synthetic healthcare CSV datasets:
 - `departments_raw.csv`
 - `encounters_raw.csv`
 
-**Dataset Folder:**  
-[Healthcare Project Datasets](./Datasets/HealthcareProjectDatasets/)
-
 ## Project Modules – Video Tutorials
 
 Follow the complete project through the eight modules below.
@@ -70,7 +67,7 @@ Follow the complete project through the eight modules below.
 
 Understand the business requirements, project scope, architecture, and overall implementation approach.
 
-[Watch Module 01 – Project Overview](PASTE_MODULE_01_YOUTUBE_LINK_HERE)
+[Watch Module 01 – Project Overview](https://youtu.be/wwvogiHRCwI?si=ihGsupiPdVRvPzxz)
 
 ### Module 02 – Microsoft Fabric Workspace Setup
 
