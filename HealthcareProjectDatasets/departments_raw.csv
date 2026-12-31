@@ -1,0 +1,13 @@
+department_id,department_name,hospital_name,bed_capacity
+DEP001,Emergency,North Medical Center,106
+DEP002,Cardiology,Central Hospital,97
+DEP003,Orthopedics,North Medical Center,89
+DEP004,Pediatrics,North Medical Center,34
+DEP005,Oncology,North Medical Center,63
+DEP006,Neurology,City General Hospital,30
+DEP007,Surgery,City General Hospital,119
+DEP008,General Medicine,Central Hospital,118
+DEP009,Radiology,City General Hospital,53
+DEP010,Maternity,City General Hospital,58
+DEP011,Dermatology,North Medical Center,61
+DEP012,ICU,Central Hospital,136

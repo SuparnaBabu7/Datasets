@@ -1,0 +1,121 @@
+doctor_id,doctor_name,specialty,employment_status
+DOC0001,Doctor 001,  Cardiology  ,Active
+DOC0002,Doctor 002,  Cardiology  ,On Leave
+DOC0003,Doctor 003,  Cardiology  ,Active
+DOC0004,Doctor 004,  Cardiology  ,Active
+DOC0005,Doctor 005,  Cardiology  ,Active
+DOC0006,Doctor 006,Pediatrics,On Leave
+DOC0007,Doctor 007,Dermatology,Active
+DOC0008,Doctor 008,Radiology,On Leave
+DOC0009,Doctor 009,Maternity,Active
+DOC0010,Doctor 010,ICU,Active
+DOC0011,Doctor 011,Orthopedics,Active
+DOC0012,Doctor 012,Cardiology,Active
+DOC0013,Doctor 013,Surgery,Active
+DOC0014,Doctor 014,Pediatrics,Active
+DOC0015,Doctor 015,Neurology,On Leave
+DOC0016,Doctor 016,Orthopedics,Active
+DOC0017,Doctor 017,Oncology,Active
+DOC0018,Doctor 018,Oncology,Active
+DOC0019,Doctor 019,Oncology,Active
+DOC0020,Doctor 020,Radiology,Active
+DOC0021,Doctor 021,General Medicine,Active
+DOC0022,Doctor 022,Neurology,Active
+DOC0023,Doctor 023,Cardiology,Active
+DOC0024,Doctor 024,Surgery,On Leave
+DOC0025,Doctor 025,Orthopedics,On Leave
+DOC0026,Doctor 026,Pediatrics,On Leave
+DOC0027,Doctor 027,Oncology,Active
+DOC0028,Doctor 028,Cardiology,Active
+DOC0029,Doctor 029,Oncology,On Leave
+DOC0030,Doctor 030,Pediatrics,Active
+DOC0031,Doctor 031,Dermatology,Active
+DOC0032,Doctor 032,Dermatology,Active
+DOC0033,Doctor 033,Emergency,Active
+DOC0034,Doctor 034,General Medicine,Active
+DOC0035,Doctor 035,General Medicine,On Leave
+DOC0036,Doctor 036,Oncology,On Leave
+DOC0037,Doctor 037,Neurology,Active
+DOC0038,Doctor 038,Maternity,On Leave
+DOC0039,Doctor 039,Oncology,Active
+DOC0040,Doctor 040,Emergency,On Leave
+DOC0041,Doctor 041,Oncology,Active
+DOC0042,Doctor 042,Pediatrics,On Leave
+DOC0043,Doctor 043,Oncology,Active
+DOC0044,Doctor 044,Orthopedics,On Leave
+DOC0045,Doctor 045,Cardiology,Active
+DOC0046,Doctor 046,ICU,Active
+DOC0047,Doctor 047,Cardiology,On Leave
+DOC0048,Doctor 048,Radiology,Active
+DOC0049,Doctor 049,Radiology,Active
+DOC0050,Doctor 050,General Medicine,Active
+DOC0051,Doctor 051,Dermatology,Active
+DOC0052,Doctor 052,Emergency,Active
+DOC0053,Doctor 053,Pediatrics,Active
+DOC0054,Doctor 054,Orthopedics,Active
+DOC0055,Doctor 055,Surgery,Active
+DOC0056,Doctor 056,General Medicine,Active
+DOC0057,Doctor 057,Dermatology,On Leave
+DOC0058,Doctor 058,Oncology,On Leave
+DOC0059,Doctor 059,Orthopedics,Active
+DOC0060,Doctor 060,ICU,Active
+DOC0061,Doctor 061,Radiology,Active
+DOC0062,Doctor 062,Maternity,On Leave
+DOC0063,Doctor 063,Neurology,Active
+DOC0064,Doctor 064,Neurology,On Leave
+DOC0065,Doctor 065,Oncology,Active
+DOC0066,Doctor 066,Radiology,Active
+DOC0067,Doctor 067,Orthopedics,Active
+DOC0068,Doctor 068,ICU,Active
+DOC0069,Doctor 069,Orthopedics,Active
+DOC0070,Doctor 070,Neurology,Active
+DOC0071,Doctor 071,Pediatrics,Active
+DOC0072,Doctor 072,General Medicine,Active
+DOC0073,Doctor 073,Radiology,Active
+DOC0074,Doctor 074,ICU,Active
+DOC0075,Doctor 075,Maternity,Active
+DOC0076,Doctor 076,Orthopedics,On Leave
+DOC0077,Doctor 077,Orthopedics,Active
+DOC0078,Doctor 078,Dermatology,Active
+DOC0079,Doctor 079,Neurology,Active
+DOC0080,Doctor 080,Cardiology,Active
+DOC0081,Doctor 081,Maternity,Active
+DOC0082,Doctor 082,General Medicine,Active
+DOC0083,Doctor 083,Emergency,Active
+DOC0084,Doctor 084,Maternity,Active
+DOC0085,Doctor 085,General Medicine,Active
+DOC0086,Doctor 086,General Medicine,Active
+DOC0087,Doctor 087,Dermatology,Active
+DOC0088,Doctor 088,Neurology,Active
+DOC0089,Doctor 089,Neurology,Active
+DOC0090,Doctor 090,General Medicine,Active
+DOC0091,Doctor 091,Orthopedics,On Leave
+DOC0092,Doctor 092,Cardiology,Active
+DOC0093,Doctor 093,Dermatology,On Leave
+DOC0094,Doctor 094,Orthopedics,Active
+DOC0095,Doctor 095,Surgery,On Leave
+DOC0096,Doctor 096,Pediatrics,Active
+DOC0097,Doctor 097,Orthopedics,Active
+DOC0098,Doctor 098,General Medicine,Active
+DOC0099,Doctor 099,Maternity,On Leave
+DOC0100,Doctor 100,Neurology,Active
+DOC0101,Doctor 101,Cardiology,On Leave
+DOC0102,Doctor 102,Orthopedics,Active
+DOC0103,Doctor 103,Cardiology,On Leave
+DOC0104,Doctor 104,Dermatology,Active
+DOC0105,Doctor 105,Pediatrics,Active
+DOC0106,Doctor 106,Oncology,Active
+DOC0107,Doctor 107,Emergency,Active
+DOC0108,Doctor 108,Neurology,Active
+DOC0109,Doctor 109,Dermatology,Active
+DOC0110,Doctor 110,Oncology,Active
+DOC0111,Doctor 111,General Medicine,Active
+DOC0112,Doctor 112,Orthopedics,Active
+DOC0113,Doctor 113,Cardiology,Active
+DOC0114,Doctor 114,Radiology,Active
+DOC0115,Doctor 115,Emergency,Active
+DOC0116,Doctor 116,Neurology,On Leave
+DOC0117,Doctor 117,Pediatrics,Active
+DOC0118,Doctor 118,Emergency,Active
+DOC0119,Doctor 119,Surgery,Active
+DOC0120,Doctor 120,ICU,On Leave

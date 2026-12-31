@@ -1,0 +1,1501 @@
+patient_id,age,gender,insurance_type,city
+PAT00001,8,,Other,Bangkok
+PAT00002,74,,Self-pay,Jakarta
+PAT00003,62,,Other,Manila
+PAT00004,42,,Other,Bangkok
+PAT00005,41,,Self-pay,Singapore
+PAT00006,82,Female,Private,Kuala Lumpur
+PAT00007,8,Other,Self-pay,Kuala Lumpur
+PAT00008,66,Male,Private,Jakarta
+PAT00009,19,Other,Self-pay,Kuala Lumpur
+PAT00010,9,Other,Other,Manila
+PAT00011,50,Male,Private,Kuala Lumpur
+PAT00012,93,Female,Self-pay,Jakarta
+PAT00013,70,Other,Public,Singapore
+PAT00014,73,Female,Self-pay,Manila
+PAT00015,68,Female,Private,Manila
+PAT00016,75,Other,Private,Bangkok
+PAT00017,49,Male,Self-pay,Kuala Lumpur
+PAT00018,12,Female,Public,Singapore
+PAT00019,80,Male,Self-pay,Bangkok
+PAT00020,43,Male,Self-pay,Jakarta
+PAT00021,48,Other,Private,Manila
+PAT00022,35,Other,Public,Bangkok
+PAT00023,17,Female,Private,Jakarta
+PAT00024,88,Female,Public,Manila
+PAT00025,75,Male,Private,Manila
+PAT00026,61,Female,Self-pay,Jakarta
+PAT00027,38,Female,Public,Singapore
+PAT00028,78,Female,Self-pay,Singapore
+PAT00029,52,Female,Public,Jakarta
+PAT00030,42,Other,Other,Jakarta
+PAT00031,43,Female,Self-pay,Singapore
+PAT00032,21,Female,Private,Singapore
+PAT00033,8,Other,Self-pay,Bangkok
+PAT00034,53,Female,Public,Bangkok
+PAT00035,85,Other,Public,Singapore
+PAT00036,6,Female,Other,Jakarta
+PAT00037,82,Female,Other,Singapore
+PAT00038,79,Female,Public,Bangkok
+PAT00039,26,Other,Private,Manila
+PAT00040,60,Male,Public,Manila
+PAT00041,15,Male,Private,Jakarta
+PAT00042,72,Female,Private,Bangkok
+PAT00043,67,Female,Private,Manila
+PAT00044,34,Male,Self-pay,Bangkok
+PAT00045,6,Female,Public,Jakarta
+PAT00046,93,Male,Other,Bangkok
+PAT00047,42,Other,Self-pay,Jakarta
+PAT00048,85,Other,Other,Manila
+PAT00049,65,Male,Public,Jakarta
+PAT00050,74,Female,Self-pay,Manila
+PAT00051,72,Female,Other,Singapore
+PAT00052,18,Other,Public,Singapore
+PAT00053,34,Male,Other,Singapore
+PAT00054,44,Male,Private,Jakarta
+PAT00055,47,Male,Other,Bangkok
+PAT00056,4,Female,Private,Kuala Lumpur
+PAT00057,52,Other,Other,Singapore
+PAT00058,14,Other,Public,Manila
+PAT00059,71,Other,Private,Bangkok
+PAT00060,65,Other,Private,Bangkok
+PAT00061,88,Female,Public,Jakarta
+PAT00062,71,Female,Private,Jakarta
+PAT00063,35,Female,Private,Singapore
+PAT00064,92,Other,Public,Singapore
+PAT00065,39,Male,Self-pay,Manila
+PAT00066,31,Male,Self-pay,Kuala Lumpur
+PAT00067,86,Other,Other,Bangkok
+PAT00068,35,Male,Self-pay,Bangkok
+PAT00069,7,Other,Public,Kuala Lumpur
+PAT00070,45,Other,Public,Kuala Lumpur
+PAT00071,76,Female,Private,Bangkok
+PAT00072,18,Male,Private,Singapore
+PAT00073,44,Other,Public,Jakarta
+PAT00074,12,Other,Other,Manila
+PAT00075,65,Female,Self-pay,Bangkok
+PAT00076,45,Female,Self-pay,Bangkok
+PAT00077,31,Male,Public,Singapore
+PAT00078,21,Other,Other,Singapore
+PAT00079,54,Female,Public,Kuala Lumpur
+PAT00080,64,Male,Private,Kuala Lumpur
+PAT00081,90,Female,Private,Singapore
+PAT00082,41,Female,Other,Manila
+PAT00083,15,Male,Private,Singapore
+PAT00084,79,Male,Public,Bangkok
+PAT00085,60,Male,Private,Jakarta
+PAT00086,67,Female,Private,Bangkok
+PAT00087,9,Other,Public,Kuala Lumpur
+PAT00088,29,Female,Public,Kuala Lumpur
+PAT00089,73,Other,Public,Bangkok
+PAT00090,79,Female,Private,Kuala Lumpur
+PAT00091,41,Other,Private,Bangkok
+PAT00092,77,Male,Private,Singapore
+PAT00093,80,Male,Self-pay,Singapore
+PAT00094,37,Female,Public,Bangkok
+PAT00095,86,Other,Other,Bangkok
+PAT00096,27,Female,Other,Singapore
+PAT00097,22,Male,Public,Manila
+PAT00098,65,Other,Private,Singapore
+PAT00099,61,Other,Public,Manila
+PAT00100,13,Other,Private,Bangkok
+PAT00101,79,Female,Private,Manila
+PAT00102,19,Other,Public,Manila
+PAT00103,77,Other,Public,Kuala Lumpur
+PAT00104,0,Female,Private,Bangkok
+PAT00105,76,Female,Self-pay,Kuala Lumpur
+PAT00106,75,Other,Private,Jakarta
+PAT00107,74,Female,Other,Kuala Lumpur
+PAT00108,63,Male,Private,Jakarta
+PAT00109,45,Female,Other,Manila
+PAT00110,67,Female,Public,Jakarta
+PAT00111,26,Other,Self-pay,Singapore
+PAT00112,74,Female,Other,Kuala Lumpur
+PAT00113,53,Other,Public,Bangkok
+PAT00114,44,Other,Other,Jakarta
+PAT00115,48,Female,Private,Jakarta
+PAT00116,54,Female,Private,Jakarta
+PAT00117,3,Other,Self-pay,Kuala Lumpur
+PAT00118,13,Male,Self-pay,Jakarta
+PAT00119,23,Female,Public,Bangkok
+PAT00120,10,Other,Other,Manila
+PAT00121,42,Female,Self-pay,Bangkok
+PAT00122,64,Female,Other,Manila
+PAT00123,62,Other,Private,Manila
+PAT00124,45,Female,Self-pay,Singapore
+PAT00125,82,Male,Private,Kuala Lumpur
+PAT00126,54,Other,Other,Kuala Lumpur
+PAT00127,7,Male,Other,Singapore
+PAT00128,73,Male,Other,Singapore
+PAT00129,55,Male,Self-pay,Bangkok
+PAT00130,60,Female,Other,Kuala Lumpur
+PAT00131,54,Male,Private,Singapore
+PAT00132,53,Other,Private,Kuala Lumpur
+PAT00133,8,Female,Other,Kuala Lumpur
+PAT00134,53,Other,Public,Singapore
+PAT00135,76,Male,Self-pay,Singapore
+PAT00136,29,Male,Public,Bangkok
+PAT00137,57,Female,Self-pay,Manila
+PAT00138,2,Male,Private,Jakarta
+PAT00139,33,Female,Private,Bangkok
+PAT00140,41,Female,Private,Manila
+PAT00141,94,Other,Private,Manila
+PAT00142,20,Female,Private,Singapore
+PAT00143,26,Male,Private,Manila
+PAT00144,39,Male,Self-pay,Singapore
+PAT00145,95,Female,Other,Singapore
+PAT00146,81,Female,Self-pay,Jakarta
+PAT00147,3,Male,Self-pay,Bangkok
+PAT00148,22,Male,Other,Singapore
+PAT00149,78,Other,Other,Kuala Lumpur
+PAT00150,5,Other,Public,Kuala Lumpur
+PAT00151,82,Female,Self-pay,Kuala Lumpur
+PAT00152,27,Female,Public,Manila
+PAT00153,88,Female,Public,Kuala Lumpur
+PAT00154,28,Male,Other,Kuala Lumpur
+PAT00155,41,Female,Public,Singapore
+PAT00156,63,Female,Other,Singapore
+PAT00157,12,Other,Other,Singapore
+PAT00158,53,Other,Other,Jakarta
+PAT00159,48,Other,Self-pay,Jakarta
+PAT00160,75,Female,Other,Jakarta
+PAT00161,95,Male,Public,Manila
+PAT00162,63,Male,Other,Jakarta
+PAT00163,39,Female,Public,Singapore
+PAT00164,39,Male,Private,Kuala Lumpur
+PAT00165,40,Male,Public,Kuala Lumpur
+PAT00166,78,Male,Private,Manila
+PAT00167,30,Other,Self-pay,Kuala Lumpur
+PAT00168,16,Other,Private,Singapore
+PAT00169,32,Male,Other,Bangkok
+PAT00170,2,Other,Self-pay,Jakarta
+PAT00171,10,Other,Self-pay,Singapore
+PAT00172,8,Male,Other,Bangkok
+PAT00173,74,Female,Private,Kuala Lumpur
+PAT00174,69,Other,Private,Manila
+PAT00175,66,Other,Other,Manila
+PAT00176,44,Other,Self-pay,Kuala Lumpur
+PAT00177,68,Female,Self-pay,Jakarta
+PAT00178,15,Male,Private,Jakarta
+PAT00179,86,Other,Public,Bangkok
+PAT00180,48,Male,Public,Singapore
+PAT00181,90,Other,Public,Kuala Lumpur
+PAT00182,14,Female,Public,Singapore
+PAT00183,47,Female,Self-pay,Bangkok
+PAT00184,66,Other,Public,Singapore
+PAT00185,47,Male,Self-pay,Jakarta
+PAT00186,42,Male,Other,Bangkok
+PAT00187,15,Male,Other,Manila
+PAT00188,36,Male,Private,Kuala Lumpur
+PAT00189,22,Other,Public,Singapore
+PAT00190,28,Female,Other,Bangkok
+PAT00191,65,Other,Public,Singapore
+PAT00192,60,Other,Self-pay,Singapore
+PAT00193,58,Male,Self-pay,Manila
+PAT00194,34,Male,Public,Manila
+PAT00195,92,Female,Self-pay,Bangkok
+PAT00196,8,Other,Public,Manila
+PAT00197,32,Male,Public,Singapore
+PAT00198,11,Female,Other,Singapore
+PAT00199,32,Male,Other,Kuala Lumpur
+PAT00200,92,Other,Private,Singapore
+PAT00201,35,Female,Other,Manila
+PAT00202,87,Female,Other,Singapore
+PAT00203,47,Other,Other,Jakarta
+PAT00204,67,Female,Public,Manila
+PAT00205,43,Other,Private,Bangkok
+PAT00206,25,Other,Self-pay,Kuala Lumpur
+PAT00207,73,Other,Other,Jakarta
+PAT00208,93,Other,Other,Jakarta
+PAT00209,25,Female,Private,Bangkok
+PAT00210,74,Female,Public,Jakarta
+PAT00211,25,Male,Other,Kuala Lumpur
+PAT00212,68,Male,Private,Bangkok
+PAT00213,75,Other,Private,Manila
+PAT00214,43,Other,Other,Jakarta
+PAT00215,70,Male,Self-pay,Singapore
+PAT00216,26,Other,Private,Jakarta
+PAT00217,7,Male,Public,Manila
+PAT00218,9,Male,Private,Manila
+PAT00219,42,Male,Other,Jakarta
+PAT00220,86,Male,Private,Singapore
+PAT00221,12,Female,Self-pay,Jakarta
+PAT00222,43,Other,Private,Manila
+PAT00223,67,Male,Other,Manila
+PAT00224,19,Other,Other,Singapore
+PAT00225,69,Male,Self-pay,Kuala Lumpur
+PAT00226,29,Other,Other,Jakarta
+PAT00227,77,Other,Self-pay,Singapore
+PAT00228,55,Male,Private,Manila
+PAT00229,52,Male,Self-pay,Singapore
+PAT00230,16,Female,Other,Bangkok
+PAT00231,44,Other,Other,Manila
+PAT00232,82,Other,Public,Bangkok
+PAT00233,1,Other,Self-pay,Bangkok
+PAT00234,72,Other,Public,Kuala Lumpur
+PAT00235,47,Other,Self-pay,Manila
+PAT00236,69,Other,Self-pay,Jakarta
+PAT00237,63,Male,Private,Singapore
+PAT00238,41,Female,Other,Kuala Lumpur
+PAT00239,29,Female,Other,Kuala Lumpur
+PAT00240,60,Female,Public,Jakarta
+PAT00241,13,Male,Public,Kuala Lumpur
+PAT00242,56,Other,Public,Jakarta
+PAT00243,9,Male,Other,Jakarta
+PAT00244,62,Female,Self-pay,Kuala Lumpur
+PAT00245,60,Female,Self-pay,Bangkok
+PAT00246,8,Other,Other,Kuala Lumpur
+PAT00247,72,Other,Other,Bangkok
+PAT00248,39,Male,Public,Kuala Lumpur
+PAT00249,75,Other,Public,Manila
+PAT00250,3,Other,Private,Kuala Lumpur
+PAT00251,17,Other,Private,Singapore
+PAT00252,47,Other,Self-pay,Singapore
+PAT00253,18,Male,Public,Manila
+PAT00254,31,Male,Private,Manila
+PAT00255,63,Male,Public,Kuala Lumpur
+PAT00256,13,Female,Public,Bangkok
+PAT00257,65,Male,Public,Jakarta
+PAT00258,9,Male,Public,Singapore
+PAT00259,16,Male,Self-pay,Jakarta
+PAT00260,56,Male,Private,Bangkok
+PAT00261,76,Male,Private,Manila
+PAT00262,16,Male,Private,Manila
+PAT00263,28,Female,Self-pay,Singapore
+PAT00264,88,Male,Other,Kuala Lumpur
+PAT00265,95,Male,Self-pay,Jakarta
+PAT00266,55,Other,Self-pay,Singapore
+PAT00267,42,Male,Self-pay,Jakarta
+PAT00268,33,Male,Self-pay,Singapore
+PAT00269,58,Female,Public,Singapore
+PAT00270,56,Female,Other,Singapore
+PAT00271,28,Male,Public,Kuala Lumpur
+PAT00272,2,Male,Private,Bangkok
+PAT00273,14,Male,Self-pay,Singapore
+PAT00274,92,Male,Private,Manila
+PAT00275,40,Other,Public,Kuala Lumpur
+PAT00276,46,Female,Other,Singapore
+PAT00277,44,Female,Public,Kuala Lumpur
+PAT00278,75,Female,Public,Bangkok
+PAT00279,6,Female,Other,Singapore
+PAT00280,7,Other,Self-pay,Singapore
+PAT00281,26,Female,Public,Manila
+PAT00282,46,Male,Other,Jakarta
+PAT00283,64,Female,Other,Kuala Lumpur
+PAT00284,47,Other,Public,Bangkok
+PAT00285,42,Other,Private,Manila
+PAT00286,90,Female,Private,Kuala Lumpur
+PAT00287,15,Female,Public,Jakarta
+PAT00288,54,Female,Public,Singapore
+PAT00289,52,Male,Public,Kuala Lumpur
+PAT00290,45,Other,Public,Jakarta
+PAT00291,77,Male,Private,Singapore
+PAT00292,25,Other,Private,Manila
+PAT00293,91,Male,Public,Manila
+PAT00294,31,Female,Private,Kuala Lumpur
+PAT00295,52,Male,Public,Kuala Lumpur
+PAT00296,49,Female,Other,Singapore
+PAT00297,81,Other,Public,Jakarta
+PAT00298,42,Female,Other,Singapore
+PAT00299,27,Male,Self-pay,Kuala Lumpur
+PAT00300,2,Male,Other,Jakarta
+PAT00301,34,Female,Self-pay,Bangkok
+PAT00302,79,Male,Private,Jakarta
+PAT00303,0,Male,Self-pay,Kuala Lumpur
+PAT00304,86,Female,Private,Bangkok
+PAT00305,52,Female,Public,Bangkok
+PAT00306,13,Female,Private,Bangkok
+PAT00307,29,Female,Private,Jakarta
+PAT00308,53,Male,Public,Manila
+PAT00309,30,Female,Public,Kuala Lumpur
+PAT00310,10,Other,Other,Manila
+PAT00311,63,Female,Self-pay,Kuala Lumpur
+PAT00312,64,Male,Private,Kuala Lumpur
+PAT00313,11,Other,Other,Jakarta
+PAT00314,26,Male,Public,Jakarta
+PAT00315,23,Other,Private,Bangkok
+PAT00316,63,Female,Other,Kuala Lumpur
+PAT00317,70,Female,Self-pay,Manila
+PAT00318,69,Female,Private,Kuala Lumpur
+PAT00319,90,Female,Private,Jakarta
+PAT00320,73,Female,Public,Manila
+PAT00321,30,Female,Public,Jakarta
+PAT00322,10,Other,Public,Bangkok
+PAT00323,59,Female,Other,Manila
+PAT00324,87,Other,Self-pay,Manila
+PAT00325,93,Other,Private,Jakarta
+PAT00326,22,Other,Other,Jakarta
+PAT00327,22,Female,Public,Singapore
+PAT00328,3,Other,Public,Jakarta
+PAT00329,13,Male,Private,Manila
+PAT00330,53,Other,Other,Jakarta
+PAT00331,52,Male,Self-pay,Kuala Lumpur
+PAT00332,35,Other,Other,Singapore
+PAT00333,29,Male,Public,Kuala Lumpur
+PAT00334,79,Female,Other,Kuala Lumpur
+PAT00335,44,Male,Public,Manila
+PAT00336,77,Female,Public,Jakarta
+PAT00337,92,Other,Self-pay,Singapore
+PAT00338,30,Female,Public,Singapore
+PAT00339,19,Female,Other,Manila
+PAT00340,91,Male,Other,Manila
+PAT00341,60,Male,Self-pay,Bangkok
+PAT00342,27,Female,Private,Singapore
+PAT00343,59,Other,Public,Singapore
+PAT00344,49,Other,Self-pay,Singapore
+PAT00345,86,Other,Self-pay,Bangkok
+PAT00346,24,Male,Other,Bangkok
+PAT00347,95,Male,Self-pay,Manila
+PAT00348,89,Male,Public,Singapore
+PAT00349,17,Male,Public,Singapore
+PAT00350,15,Female,Other,Manila
+PAT00351,51,Female,Public,Manila
+PAT00352,4,Female,Other,Bangkok
+PAT00353,28,Male,Public,Singapore
+PAT00354,41,Female,Self-pay,Singapore
+PAT00355,93,Female,Other,Singapore
+PAT00356,95,Other,Private,Bangkok
+PAT00357,14,Male,Public,Manila
+PAT00358,85,Male,Other,Bangkok
+PAT00359,8,Male,Public,Kuala Lumpur
+PAT00360,71,Other,Self-pay,Bangkok
+PAT00361,81,Other,Other,Singapore
+PAT00362,85,Female,Self-pay,Manila
+PAT00363,21,Other,Public,Manila
+PAT00364,85,Male,Other,Bangkok
+PAT00365,11,Other,Public,Manila
+PAT00366,49,Male,Self-pay,Jakarta
+PAT00367,45,Female,Self-pay,Jakarta
+PAT00368,30,Other,Private,Kuala Lumpur
+PAT00369,2,Female,Private,Manila
+PAT00370,74,Other,Public,Bangkok
+PAT00371,32,Female,Other,Singapore
+PAT00372,63,Female,Public,Manila
+PAT00373,39,Male,Private,Singapore
+PAT00374,35,Other,Self-pay,Jakarta
+PAT00375,85,Male,Self-pay,Singapore
+PAT00376,9,Female,Self-pay,Bangkok
+PAT00377,70,Female,Self-pay,Jakarta
+PAT00378,71,Other,Self-pay,Jakarta
+PAT00379,36,Other,Other,Bangkok
+PAT00380,25,Female,Private,Bangkok
+PAT00381,0,Male,Other,Kuala Lumpur
+PAT00382,89,Female,Other,Manila
+PAT00383,90,Female,Other,Jakarta
+PAT00384,23,Other,Other,Singapore
+PAT00385,3,Male,Other,Singapore
+PAT00386,11,Female,Public,Kuala Lumpur
+PAT00387,6,Male,Other,Bangkok
+PAT00388,79,Male,Self-pay,Jakarta
+PAT00389,85,Female,Private,Kuala Lumpur
+PAT00390,14,Male,Self-pay,Jakarta
+PAT00391,71,Female,Private,Manila
+PAT00392,17,Female,Self-pay,Jakarta
+PAT00393,35,Other,Other,Singapore
+PAT00394,57,Other,Public,Singapore
+PAT00395,69,Female,Private,Jakarta
+PAT00396,83,Other,Other,Jakarta
+PAT00397,4,Male,Private,Manila
+PAT00398,18,Other,Other,Jakarta
+PAT00399,26,Other,Public,Bangkok
+PAT00400,29,Male,Self-pay,Jakarta
+PAT00401,95,Male,Other,Kuala Lumpur
+PAT00402,74,Male,Other,Bangkok
+PAT00403,30,Other,Public,Bangkok
+PAT00404,93,Female,Other,Bangkok
+PAT00405,47,Female,Private,Singapore
+PAT00406,48,Female,Private,Bangkok
+PAT00407,41,Female,Private,Kuala Lumpur
+PAT00408,13,Female,Self-pay,Bangkok
+PAT00409,89,Female,Self-pay,Bangkok
+PAT00410,1,Other,Private,Bangkok
+PAT00411,16,Female,Public,Manila
+PAT00412,22,Other,Other,Jakarta
+PAT00413,26,Female,Public,Singapore
+PAT00414,12,Other,Public,Bangkok
+PAT00415,1,Female,Self-pay,Bangkok
+PAT00416,65,Male,Private,Singapore
+PAT00417,93,Female,Self-pay,Singapore
+PAT00418,11,Male,Other,Kuala Lumpur
+PAT00419,28,Male,Public,Manila
+PAT00420,48,Male,Private,Jakarta
+PAT00421,89,Male,Self-pay,Manila
+PAT00422,66,Male,Other,Manila
+PAT00423,73,Other,Self-pay,Jakarta
+PAT00424,55,Male,Private,Bangkok
+PAT00425,40,Male,Self-pay,Kuala Lumpur
+PAT00426,19,Female,Other,Singapore
+PAT00427,82,Male,Private,Kuala Lumpur
+PAT00428,77,Female,Other,Jakarta
+PAT00429,2,Female,Other,Singapore
+PAT00430,68,Other,Private,Kuala Lumpur
+PAT00431,8,Female,Public,Singapore
+PAT00432,70,Male,Other,Bangkok
+PAT00433,79,Other,Public,Manila
+PAT00434,12,Other,Private,Manila
+PAT00435,41,Female,Public,Kuala Lumpur
+PAT00436,11,Female,Self-pay,Jakarta
+PAT00437,54,Male,Private,Manila
+PAT00438,89,Male,Self-pay,Jakarta
+PAT00439,7,Other,Other,Kuala Lumpur
+PAT00440,38,Female,Other,Kuala Lumpur
+PAT00441,93,Female,Other,Bangkok
+PAT00442,28,Female,Public,Jakarta
+PAT00443,12,Other,Private,Manila
+PAT00444,46,Female,Public,Manila
+PAT00445,48,Male,Other,Singapore
+PAT00446,63,Female,Self-pay,Bangkok
+PAT00447,30,Female,Private,Kuala Lumpur
+PAT00448,91,Other,Self-pay,Jakarta
+PAT00449,50,Female,Self-pay,Kuala Lumpur
+PAT00450,27,Female,Private,Kuala Lumpur
+PAT00451,92,Other,Private,Kuala Lumpur
+PAT00452,88,Male,Public,Singapore
+PAT00453,47,Female,Private,Bangkok
+PAT00454,2,Male,Private,Singapore
+PAT00455,57,Other,Other,Kuala Lumpur
+PAT00456,53,Male,Other,Singapore
+PAT00457,14,Male,Other,Singapore
+PAT00458,60,Male,Public,Kuala Lumpur
+PAT00459,80,Male,Other,Manila
+PAT00460,10,Female,Private,Manila
+PAT00461,69,Other,Private,Kuala Lumpur
+PAT00462,13,Other,Other,Jakarta
+PAT00463,71,Female,Other,Manila
+PAT00464,40,Other,Public,Kuala Lumpur
+PAT00465,0,Other,Private,Manila
+PAT00466,92,Other,Self-pay,Singapore
+PAT00467,15,Male,Self-pay,Kuala Lumpur
+PAT00468,57,Male,Private,Kuala Lumpur
+PAT00469,17,Other,Self-pay,Singapore
+PAT00470,89,Female,Other,Manila
+PAT00471,70,Other,Public,Manila
+PAT00472,77,Other,Self-pay,Kuala Lumpur
+PAT00473,41,Other,Self-pay,Manila
+PAT00474,44,Male,Other,Bangkok
+PAT00475,60,Male,Private,Manila
+PAT00476,75,Female,Public,Manila
+PAT00477,81,Other,Self-pay,Jakarta
+PAT00478,1,Male,Self-pay,Singapore
+PAT00479,63,Female,Private,Manila
+PAT00480,10,Other,Other,Bangkok
+PAT00481,27,Male,Other,Manila
+PAT00482,79,Male,Public,Manila
+PAT00483,24,Female,Other,Singapore
+PAT00484,76,Other,Public,Jakarta
+PAT00485,44,Male,Private,Singapore
+PAT00486,22,Other,Public,Singapore
+PAT00487,32,Other,Private,Manila
+PAT00488,50,Female,Other,Manila
+PAT00489,73,Female,Private,Manila
+PAT00490,58,Other,Self-pay,Manila
+PAT00491,89,Male,Public,Bangkok
+PAT00492,83,Male,Self-pay,Jakarta
+PAT00493,72,Female,Private,Manila
+PAT00494,57,Male,Self-pay,Jakarta
+PAT00495,27,Other,Other,Bangkok
+PAT00496,39,Female,Self-pay,Kuala Lumpur
+PAT00497,11,Male,Public,Bangkok
+PAT00498,35,Other,Private,Manila
+PAT00499,88,Female,Public,Bangkok
+PAT00500,40,Female,Private,Jakarta
+PAT00501,10,Other,Public,Singapore
+PAT00502,62,Female,Self-pay,Singapore
+PAT00503,92,Male,Private,Bangkok
+PAT00504,83,Male,Public,Bangkok
+PAT00505,26,Other,Public,Bangkok
+PAT00506,43,Female,Other,Manila
+PAT00507,50,Male,Other,Jakarta
+PAT00508,23,Female,Other,Manila
+PAT00509,25,Other,Public,Bangkok
+PAT00510,22,Male,Private,Kuala Lumpur
+PAT00511,95,Male,Other,Manila
+PAT00512,71,Male,Self-pay,Singapore
+PAT00513,80,Female,Public,Jakarta
+PAT00514,78,Other,Public,Manila
+PAT00515,92,Male,Private,Bangkok
+PAT00516,10,Female,Other,Manila
+PAT00517,84,Male,Public,Singapore
+PAT00518,6,Other,Other,Jakarta
+PAT00519,45,Other,Self-pay,Bangkok
+PAT00520,57,Male,Other,Bangkok
+PAT00521,34,Female,Other,Manila
+PAT00522,14,Male,Private,Jakarta
+PAT00523,18,Male,Other,Bangkok
+PAT00524,79,Male,Public,Jakarta
+PAT00525,30,Female,Private,Manila
+PAT00526,29,Male,Public,Singapore
+PAT00527,88,Male,Public,Kuala Lumpur
+PAT00528,13,Other,Public,Singapore
+PAT00529,87,Male,Public,Bangkok
+PAT00530,88,Male,Public,Kuala Lumpur
+PAT00531,57,Male,Private,Kuala Lumpur
+PAT00532,15,Female,Public,Manila
+PAT00533,14,Female,Public,Kuala Lumpur
+PAT00534,27,Other,Other,Singapore
+PAT00535,55,Other,Public,Singapore
+PAT00536,14,Other,Public,Kuala Lumpur
+PAT00537,43,Male,Public,Manila
+PAT00538,11,Female,Public,Jakarta
+PAT00539,51,Other,Self-pay,Manila
+PAT00540,2,Male,Other,Kuala Lumpur
+PAT00541,68,Female,Self-pay,Kuala Lumpur
+PAT00542,5,Other,Self-pay,Singapore
+PAT00543,18,Other,Public,Kuala Lumpur
+PAT00544,16,Other,Other,Jakarta
+PAT00545,79,Female,Public,Manila
+PAT00546,5,Other,Self-pay,Kuala Lumpur
+PAT00547,41,Male,Private,Bangkok
+PAT00548,56,Male,Other,Bangkok
+PAT00549,49,Other,Private,Kuala Lumpur
+PAT00550,65,Male,Self-pay,Manila
+PAT00551,77,Female,Private,Jakarta
+PAT00552,37,Female,Self-pay,Singapore
+PAT00553,79,Male,Other,Manila
+PAT00554,30,Other,Self-pay,Manila
+PAT00555,94,Other,Private,Singapore
+PAT00556,48,Male,Private,Manila
+PAT00557,70,Other,Self-pay,Manila
+PAT00558,84,Other,Private,Manila
+PAT00559,76,Male,Public,Kuala Lumpur
+PAT00560,81,Male,Private,Bangkok
+PAT00561,51,Other,Public,Jakarta
+PAT00562,4,Male,Public,Bangkok
+PAT00563,47,Female,Private,Bangkok
+PAT00564,17,Other,Other,Bangkok
+PAT00565,85,Male,Other,Jakarta
+PAT00566,22,Male,Private,Bangkok
+PAT00567,21,Other,Private,Jakarta
+PAT00568,23,Other,Public,Singapore
+PAT00569,61,Female,Other,Singapore
+PAT00570,54,Male,Public,Manila
+PAT00571,91,Female,Other,Manila
+PAT00572,39,Male,Other,Jakarta
+PAT00573,27,Male,Self-pay,Singapore
+PAT00574,4,Male,Private,Bangkok
+PAT00575,0,Other,Other,Singapore
+PAT00576,35,Male,Self-pay,Kuala Lumpur
+PAT00577,88,Male,Self-pay,Kuala Lumpur
+PAT00578,50,Male,Other,Singapore
+PAT00579,85,Female,Other,Manila
+PAT00580,9,Female,Public,Jakarta
+PAT00581,8,Other,Other,Kuala Lumpur
+PAT00582,80,Female,Other,Jakarta
+PAT00583,10,Female,Public,Singapore
+PAT00584,4,Other,Private,Jakarta
+PAT00585,38,Female,Other,Jakarta
+PAT00586,88,Male,Public,Kuala Lumpur
+PAT00587,66,Other,Private,Manila
+PAT00588,9,Male,Self-pay,Kuala Lumpur
+PAT00589,80,Female,Self-pay,Singapore
+PAT00590,80,Female,Other,Jakarta
+PAT00591,76,Other,Public,Manila
+PAT00592,86,Female,Private,Kuala Lumpur
+PAT00593,23,Other,Other,Singapore
+PAT00594,94,Female,Self-pay,Manila
+PAT00595,30,Female,Public,Jakarta
+PAT00596,76,Other,Private,Singapore
+PAT00597,55,Other,Private,Bangkok
+PAT00598,74,Other,Self-pay,Kuala Lumpur
+PAT00599,60,Other,Private,Manila
+PAT00600,61,Female,Self-pay,Kuala Lumpur
+PAT00601,59,Other,Private,Jakarta
+PAT00602,74,Other,Self-pay,Jakarta
+PAT00603,70,Female,Public,Kuala Lumpur
+PAT00604,12,Female,Self-pay,Jakarta
+PAT00605,79,Other,Other,Singapore
+PAT00606,51,Female,Public,Bangkok
+PAT00607,31,Other,Private,Bangkok
+PAT00608,49,Female,Self-pay,Manila
+PAT00609,92,Female,Self-pay,Kuala Lumpur
+PAT00610,82,Female,Self-pay,Kuala Lumpur
+PAT00611,80,Female,Self-pay,Jakarta
+PAT00612,44,Other,Self-pay,Bangkok
+PAT00613,75,Other,Self-pay,Manila
+PAT00614,36,Other,Public,Singapore
+PAT00615,65,Other,Other,Kuala Lumpur
+PAT00616,61,Female,Private,Kuala Lumpur
+PAT00617,23,Other,Public,Kuala Lumpur
+PAT00618,25,Male,Private,Jakarta
+PAT00619,5,Male,Private,Manila
+PAT00620,13,Other,Public,Singapore
+PAT00621,41,Other,Other,Manila
+PAT00622,45,Other,Public,Bangkok
+PAT00623,15,Male,Private,Bangkok
+PAT00624,40,Male,Private,Bangkok
+PAT00625,58,Other,Other,Singapore
+PAT00626,22,Female,Self-pay,Bangkok
+PAT00627,32,Female,Other,Kuala Lumpur
+PAT00628,35,Male,Public,Jakarta
+PAT00629,48,Female,Other,Bangkok
+PAT00630,35,Female,Other,Bangkok
+PAT00631,70,Other,Private,Kuala Lumpur
+PAT00632,31,Other,Self-pay,Kuala Lumpur
+PAT00633,41,Male,Public,Jakarta
+PAT00634,36,Male,Other,Singapore
+PAT00635,17,Male,Other,Bangkok
+PAT00636,65,Other,Private,Singapore
+PAT00637,22,Male,Self-pay,Jakarta
+PAT00638,28,Female,Private,Bangkok
+PAT00639,76,Male,Public,Singapore
+PAT00640,91,Male,Self-pay,Manila
+PAT00641,64,Other,Self-pay,Kuala Lumpur
+PAT00642,87,Other,Other,Singapore
+PAT00643,82,Other,Other,Bangkok
+PAT00644,46,Male,Private,Jakarta
+PAT00645,73,Male,Other,Bangkok
+PAT00646,31,Male,Self-pay,Bangkok
+PAT00647,44,Female,Self-pay,Jakarta
+PAT00648,51,Other,Self-pay,Manila
+PAT00649,92,Other,Other,Kuala Lumpur
+PAT00650,81,Other,Self-pay,Jakarta
+PAT00651,46,Female,Public,Singapore
+PAT00652,62,Female,Public,Bangkok
+PAT00653,19,Other,Private,Kuala Lumpur
+PAT00654,77,Male,Self-pay,Bangkok
+PAT00655,53,Other,Self-pay,Manila
+PAT00656,51,Male,Private,Manila
+PAT00657,73,Male,Self-pay,Manila
+PAT00658,60,Male,Other,Singapore
+PAT00659,6,Other,Private,Singapore
+PAT00660,27,Male,Private,Manila
+PAT00661,16,Other,Self-pay,Kuala Lumpur
+PAT00662,70,Female,Private,Singapore
+PAT00663,3,Male,Other,Kuala Lumpur
+PAT00664,19,Other,Other,Manila
+PAT00665,57,Other,Self-pay,Kuala Lumpur
+PAT00666,66,Other,Private,Singapore
+PAT00667,48,Female,Self-pay,Bangkok
+PAT00668,82,Other,Public,Singapore
+PAT00669,88,Other,Private,Kuala Lumpur
+PAT00670,12,Other,Public,Singapore
+PAT00671,91,Female,Public,Bangkok
+PAT00672,58,Other,Public,Jakarta
+PAT00673,61,Other,Self-pay,Manila
+PAT00674,9,Other,Public,Kuala Lumpur
+PAT00675,59,Female,Self-pay,Kuala Lumpur
+PAT00676,69,Other,Private,Singapore
+PAT00677,55,Female,Private,Kuala Lumpur
+PAT00678,8,Male,Other,Jakarta
+PAT00679,50,Male,Self-pay,Singapore
+PAT00680,89,Male,Self-pay,Jakarta
+PAT00681,69,Other,Self-pay,Manila
+PAT00682,13,Female,Public,Bangkok
+PAT00683,92,Male,Public,Bangkok
+PAT00684,92,Male,Self-pay,Manila
+PAT00685,16,Male,Other,Bangkok
+PAT00686,76,Female,Public,Bangkok
+PAT00687,39,Female,Public,Manila
+PAT00688,56,Female,Other,Singapore
+PAT00689,42,Male,Other,Manila
+PAT00690,75,Male,Public,Kuala Lumpur
+PAT00691,95,Male,Private,Bangkok
+PAT00692,76,Male,Self-pay,Manila
+PAT00693,89,Female,Public,Jakarta
+PAT00694,90,Female,Private,Singapore
+PAT00695,8,Male,Private,Kuala Lumpur
+PAT00696,24,Other,Self-pay,Jakarta
+PAT00697,69,Female,Private,Manila
+PAT00698,56,Other,Private,Manila
+PAT00699,4,Male,Private,Jakarta
+PAT00700,9,Female,Other,Manila
+PAT00701,49,Male,Public,Jakarta
+PAT00702,59,Female,Public,Jakarta
+PAT00703,16,Female,Public,Manila
+PAT00704,16,Male,Other,Bangkok
+PAT00705,12,Male,Other,Jakarta
+PAT00706,54,Other,Self-pay,Jakarta
+PAT00707,0,Female,Public,Bangkok
+PAT00708,54,Other,Other,Bangkok
+PAT00709,45,Female,Private,Jakarta
+PAT00710,44,Female,Other,Singapore
+PAT00711,65,Other,Private,Singapore
+PAT00712,50,Other,Other,Singapore
+PAT00713,69,Male,Other,Jakarta
+PAT00714,73,Female,Public,Bangkok
+PAT00715,88,Female,Self-pay,Manila
+PAT00716,76,Male,Private,Kuala Lumpur
+PAT00717,49,Male,Private,Bangkok
+PAT00718,47,Other,Private,Bangkok
+PAT00719,22,Female,Self-pay,Singapore
+PAT00720,57,Female,Private,Kuala Lumpur
+PAT00721,13,Other,Self-pay,Kuala Lumpur
+PAT00722,89,Female,Self-pay,Manila
+PAT00723,81,Female,Other,Manila
+PAT00724,11,Male,Other,Manila
+PAT00725,75,Male,Public,Jakarta
+PAT00726,11,Male,Other,Jakarta
+PAT00727,69,Other,Public,Kuala Lumpur
+PAT00728,8,Other,Self-pay,Bangkok
+PAT00729,46,Female,Private,Singapore
+PAT00730,63,Other,Self-pay,Kuala Lumpur
+PAT00731,69,Male,Self-pay,Singapore
+PAT00732,40,Female,Other,Jakarta
+PAT00733,88,Other,Private,Kuala Lumpur
+PAT00734,74,Female,Other,Singapore
+PAT00735,19,Male,Private,Kuala Lumpur
+PAT00736,64,Other,Public,Manila
+PAT00737,70,Female,Private,Jakarta
+PAT00738,32,Female,Self-pay,Manila
+PAT00739,70,Male,Self-pay,Manila
+PAT00740,86,Other,Other,Manila
+PAT00741,78,Female,Public,Kuala Lumpur
+PAT00742,73,Male,Private,Manila
+PAT00743,60,Male,Other,Manila
+PAT00744,25,Female,Private,Manila
+PAT00745,76,Other,Public,Kuala Lumpur
+PAT00746,34,Other,Other,Kuala Lumpur
+PAT00747,51,Male,Private,Jakarta
+PAT00748,30,Female,Other,Manila
+PAT00749,30,Female,Other,Manila
+PAT00750,15,Male,Other,Jakarta
+PAT00751,92,Male,Self-pay,Singapore
+PAT00752,14,Male,Other,Jakarta
+PAT00753,8,Female,Other,Bangkok
+PAT00754,89,Male,Private,Jakarta
+PAT00755,53,Female,Public,Kuala Lumpur
+PAT00756,42,Other,Private,Kuala Lumpur
+PAT00757,70,Other,Self-pay,Singapore
+PAT00758,36,Male,Self-pay,Kuala Lumpur
+PAT00759,12,Female,Public,Bangkok
+PAT00760,70,Other,Self-pay,Kuala Lumpur
+PAT00761,16,Female,Public,Manila
+PAT00762,53,Other,Self-pay,Singapore
+PAT00763,91,Female,Self-pay,Jakarta
+PAT00764,89,Male,Self-pay,Jakarta
+PAT00765,34,Female,Private,Manila
+PAT00766,74,Female,Private,Manila
+PAT00767,58,Other,Self-pay,Jakarta
+PAT00768,46,Other,Self-pay,Bangkok
+PAT00769,13,Female,Other,Bangkok
+PAT00770,36,Other,Private,Jakarta
+PAT00771,62,Female,Private,Singapore
+PAT00772,94,Female,Private,Jakarta
+PAT00773,0,Female,Self-pay,Kuala Lumpur
+PAT00774,68,Male,Public,Jakarta
+PAT00775,81,Female,Private,Bangkok
+PAT00776,91,Male,Public,Kuala Lumpur
+PAT00777,40,Female,Self-pay,Kuala Lumpur
+PAT00778,11,Female,Other,Manila
+PAT00779,26,Male,Other,Kuala Lumpur
+PAT00780,81,Other,Private,Singapore
+PAT00781,84,Other,Public,Bangkok
+PAT00782,61,Male,Public,Bangkok
+PAT00783,11,Female,Public,Manila
+PAT00784,11,Other,Other,Bangkok
+PAT00785,45,Other,Other,Manila
+PAT00786,56,Other,Self-pay,Jakarta
+PAT00787,3,Other,Public,Kuala Lumpur
+PAT00788,65,Other,Public,Manila
+PAT00789,52,Other,Other,Kuala Lumpur
+PAT00790,1,Male,Private,Kuala Lumpur
+PAT00791,9,Male,Public,Manila
+PAT00792,43,Female,Public,Manila
+PAT00793,69,Female,Private,Kuala Lumpur
+PAT00794,79,Other,Self-pay,Bangkok
+PAT00795,41,Other,Other,Manila
+PAT00796,28,Other,Private,Bangkok
+PAT00797,92,Female,Self-pay,Singapore
+PAT00798,44,Male,Public,Bangkok
+PAT00799,30,Female,Public,Singapore
+PAT00800,42,Other,Public,Manila
+PAT00801,1,Female,Other,Singapore
+PAT00802,28,Female,Self-pay,Manila
+PAT00803,49,Male,Other,Singapore
+PAT00804,88,Other,Public,Jakarta
+PAT00805,70,Other,Public,Kuala Lumpur
+PAT00806,75,Female,Other,Manila
+PAT00807,52,Female,Public,Kuala Lumpur
+PAT00808,10,Female,Public,Bangkok
+PAT00809,37,Female,Self-pay,Singapore
+PAT00810,95,Male,Self-pay,Jakarta
+PAT00811,4,Female,Public,Manila
+PAT00812,84,Female,Private,Manila
+PAT00813,65,Male,Self-pay,Kuala Lumpur
+PAT00814,27,Female,Private,Kuala Lumpur
+PAT00815,74,Female,Private,Jakarta
+PAT00816,80,Female,Public,Jakarta
+PAT00817,4,Female,Private,Jakarta
+PAT00818,10,Male,Other,Singapore
+PAT00819,63,Other,Self-pay,Bangkok
+PAT00820,95,Other,Other,Kuala Lumpur
+PAT00821,2,Female,Public,Kuala Lumpur
+PAT00822,63,Female,Public,Manila
+PAT00823,13,Male,Self-pay,Bangkok
+PAT00824,62,Male,Public,Kuala Lumpur
+PAT00825,59,Other,Self-pay,Manila
+PAT00826,8,Other,Other,Kuala Lumpur
+PAT00827,65,Male,Private,Jakarta
+PAT00828,86,Female,Self-pay,Kuala Lumpur
+PAT00829,82,Female,Self-pay,Singapore
+PAT00830,2,Female,Public,Jakarta
+PAT00831,23,Female,Other,Jakarta
+PAT00832,23,Other,Public,Manila
+PAT00833,43,Female,Other,Kuala Lumpur
+PAT00834,13,Other,Self-pay,Manila
+PAT00835,82,Male,Public,Bangkok
+PAT00836,74,Male,Self-pay,Singapore
+PAT00837,77,Male,Public,Bangkok
+PAT00838,19,Other,Self-pay,Jakarta
+PAT00839,1,Female,Other,Kuala Lumpur
+PAT00840,87,Female,Other,Jakarta
+PAT00841,27,Male,Other,Kuala Lumpur
+PAT00842,63,Male,Private,Bangkok
+PAT00843,87,Male,Self-pay,Jakarta
+PAT00844,3,Other,Private,Jakarta
+PAT00845,0,Male,Other,Kuala Lumpur
+PAT00846,0,Female,Private,Kuala Lumpur
+PAT00847,15,Female,Other,Jakarta
+PAT00848,4,Other,Private,Jakarta
+PAT00849,78,Female,Self-pay,Kuala Lumpur
+PAT00850,58,Male,Public,Jakarta
+PAT00851,94,Male,Self-pay,Kuala Lumpur
+PAT00852,76,Other,Public,Jakarta
+PAT00853,92,Other,Public,Singapore
+PAT00854,22,Male,Private,Jakarta
+PAT00855,27,Female,Private,Bangkok
+PAT00856,81,Male,Self-pay,Manila
+PAT00857,23,Male,Private,Bangkok
+PAT00858,5,Female,Public,Bangkok
+PAT00859,64,Male,Private,Singapore
+PAT00860,76,Female,Private,Kuala Lumpur
+PAT00861,92,Male,Self-pay,Bangkok
+PAT00862,89,Other,Self-pay,Manila
+PAT00863,11,Other,Public,Jakarta
+PAT00864,74,Female,Self-pay,Manila
+PAT00865,81,Other,Self-pay,Kuala Lumpur
+PAT00866,67,Female,Other,Singapore
+PAT00867,78,Male,Self-pay,Singapore
+PAT00868,80,Female,Other,Jakarta
+PAT00869,42,Female,Public,Bangkok
+PAT00870,3,Female,Self-pay,Kuala Lumpur
+PAT00871,43,Female,Public,Bangkok
+PAT00872,19,Other,Public,Bangkok
+PAT00873,10,Female,Other,Kuala Lumpur
+PAT00874,11,Male,Private,Kuala Lumpur
+PAT00875,66,Other,Self-pay,Bangkok
+PAT00876,48,Other,Self-pay,Bangkok
+PAT00877,51,Other,Self-pay,Singapore
+PAT00878,71,Female,Public,Kuala Lumpur
+PAT00879,52,Other,Public,Jakarta
+PAT00880,60,Male,Public,Jakarta
+PAT00881,8,Female,Other,Singapore
+PAT00882,81,Male,Public,Manila
+PAT00883,43,Other,Self-pay,Kuala Lumpur
+PAT00884,14,Male,Private,Kuala Lumpur
+PAT00885,78,Female,Public,Singapore
+PAT00886,70,Other,Private,Manila
+PAT00887,5,Other,Public,Kuala Lumpur
+PAT00888,18,Other,Public,Manila
+PAT00889,1,Other,Public,Jakarta
+PAT00890,25,Other,Other,Manila
+PAT00891,9,Male,Self-pay,Singapore
+PAT00892,68,Female,Other,Singapore
+PAT00893,50,Male,Private,Manila
+PAT00894,94,Female,Public,Manila
+PAT00895,71,Male,Self-pay,Jakarta
+PAT00896,58,Male,Other,Singapore
+PAT00897,48,Other,Self-pay,Manila
+PAT00898,5,Female,Public,Kuala Lumpur
+PAT00899,6,Female,Private,Manila
+PAT00900,59,Other,Other,Manila
+PAT00901,0,Female,Self-pay,Manila
+PAT00902,4,Male,Other,Bangkok
+PAT00903,21,Other,Self-pay,Bangkok
+PAT00904,84,Male,Public,Jakarta
+PAT00905,44,Male,Other,Singapore
+PAT00906,68,Other,Other,Kuala Lumpur
+PAT00907,39,Male,Self-pay,Bangkok
+PAT00908,16,Other,Other,Manila
+PAT00909,35,Male,Public,Jakarta
+PAT00910,8,Female,Other,Bangkok
+PAT00911,73,Male,Public,Singapore
+PAT00912,17,Female,Other,Jakarta
+PAT00913,36,Other,Public,Jakarta
+PAT00914,94,Male,Self-pay,Manila
+PAT00915,56,Male,Other,Kuala Lumpur
+PAT00916,44,Male,Public,Kuala Lumpur
+PAT00917,52,Male,Public,Kuala Lumpur
+PAT00918,75,Female,Other,Singapore
+PAT00919,24,Female,Public,Jakarta
+PAT00920,61,Male,Self-pay,Bangkok
+PAT00921,83,Female,Other,Manila
+PAT00922,54,Other,Self-pay,Manila
+PAT00923,42,Female,Private,Singapore
+PAT00924,13,Other,Private,Kuala Lumpur
+PAT00925,23,Male,Self-pay,Kuala Lumpur
+PAT00926,90,Male,Self-pay,Kuala Lumpur
+PAT00927,51,Female,Self-pay,Manila
+PAT00928,28,Male,Public,Singapore
+PAT00929,40,Other,Self-pay,Singapore
+PAT00930,55,Female,Self-pay,Manila
+PAT00931,51,Female,Self-pay,Manila
+PAT00932,67,Male,Public,Kuala Lumpur
+PAT00933,24,Female,Self-pay,Kuala Lumpur
+PAT00934,62,Female,Self-pay,Jakarta
+PAT00935,42,Male,Public,Jakarta
+PAT00936,90,Male,Other,Manila
+PAT00937,15,Male,Self-pay,Jakarta
+PAT00938,14,Other,Private,Singapore
+PAT00939,44,Other,Self-pay,Jakarta
+PAT00940,48,Female,Self-pay,Jakarta
+PAT00941,66,Male,Self-pay,Jakarta
+PAT00942,38,Female,Private,Jakarta
+PAT00943,87,Female,Other,Manila
+PAT00944,45,Female,Other,Manila
+PAT00945,12,Male,Public,Kuala Lumpur
+PAT00946,11,Other,Self-pay,Kuala Lumpur
+PAT00947,93,Other,Public,Bangkok
+PAT00948,12,Male,Private,Jakarta
+PAT00949,90,Other,Other,Jakarta
+PAT00950,26,Female,Public,Singapore
+PAT00951,8,Other,Private,Kuala Lumpur
+PAT00952,29,Other,Public,Bangkok
+PAT00953,59,Female,Self-pay,Manila
+PAT00954,41,Male,Private,Bangkok
+PAT00955,75,Other,Self-pay,Kuala Lumpur
+PAT00956,58,Male,Other,Singapore
+PAT00957,38,Other,Self-pay,Singapore
+PAT00958,60,Other,Self-pay,Kuala Lumpur
+PAT00959,93,Male,Public,Jakarta
+PAT00960,39,Female,Public,Manila
+PAT00961,14,Male,Other,Manila
+PAT00962,39,Female,Other,Singapore
+PAT00963,80,Male,Self-pay,Bangkok
+PAT00964,20,Male,Private,Kuala Lumpur
+PAT00965,91,Male,Public,Singapore
+PAT00966,56,Female,Other,Jakarta
+PAT00967,57,Female,Other,Singapore
+PAT00968,30,Other,Public,Kuala Lumpur
+PAT00969,88,Female,Self-pay,Jakarta
+PAT00970,3,Female,Self-pay,Kuala Lumpur
+PAT00971,28,Other,Private,Jakarta
+PAT00972,40,Female,Other,Jakarta
+PAT00973,45,Male,Public,Bangkok
+PAT00974,45,Female,Private,Singapore
+PAT00975,14,Female,Public,Singapore
+PAT00976,21,Male,Self-pay,Jakarta
+PAT00977,9,Male,Self-pay,Kuala Lumpur
+PAT00978,54,Female,Other,Bangkok
+PAT00979,33,Female,Self-pay,Singapore
+PAT00980,54,Female,Public,Jakarta
+PAT00981,56,Male,Private,Manila
+PAT00982,67,Other,Public,Singapore
+PAT00983,52,Female,Self-pay,Kuala Lumpur
+PAT00984,62,Female,Self-pay,Manila
+PAT00985,56,Male,Other,Jakarta
+PAT00986,62,Male,Private,Singapore
+PAT00987,59,Female,Private,Kuala Lumpur
+PAT00988,30,Female,Public,Bangkok
+PAT00989,23,Male,Private,Manila
+PAT00990,75,Male,Private,Kuala Lumpur
+PAT00991,32,Male,Other,Jakarta
+PAT00992,52,Female,Other,Bangkok
+PAT00993,18,Other,Public,Singapore
+PAT00994,41,Male,Private,Kuala Lumpur
+PAT00995,50,Male,Self-pay,Bangkok
+PAT00996,60,Female,Private,Singapore
+PAT00997,50,Other,Public,Bangkok
+PAT00998,34,Other,Other,Jakarta
+PAT00999,92,Female,Self-pay,Manila
+PAT01000,49,Other,Self-pay,Singapore
+PAT01001,77,Other,Private,Manila
+PAT01002,70,Female,Other,Kuala Lumpur
+PAT01003,53,Other,Public,Singapore
+PAT01004,85,Female,Private,Bangkok
+PAT01005,12,Female,Other,Jakarta
+PAT01006,88,Female,Other,Manila
+PAT01007,81,Male,Private,Singapore
+PAT01008,48,Male,Self-pay,Singapore
+PAT01009,70,Male,Public,Jakarta
+PAT01010,49,Female,Public,Manila
+PAT01011,25,Female,Private,Jakarta
+PAT01012,76,Other,Other,Bangkok
+PAT01013,23,Other,Self-pay,Manila
+PAT01014,30,Other,Private,Manila
+PAT01015,49,Female,Private,Jakarta
+PAT01016,80,Other,Public,Bangkok
+PAT01017,36,Other,Private,Jakarta
+PAT01018,47,Male,Public,Bangkok
+PAT01019,3,Female,Public,Jakarta
+PAT01020,11,Other,Self-pay,Jakarta
+PAT01021,5,Male,Public,Jakarta
+PAT01022,6,Female,Public,Bangkok
+PAT01023,83,Female,Self-pay,Bangkok
+PAT01024,80,Male,Private,Manila
+PAT01025,78,Female,Private,Bangkok
+PAT01026,5,Female,Public,Singapore
+PAT01027,7,Male,Public,Jakarta
+PAT01028,26,Other,Private,Kuala Lumpur
+PAT01029,54,Female,Self-pay,Singapore
+PAT01030,32,Male,Private,Singapore
+PAT01031,46,Other,Self-pay,Jakarta
+PAT01032,16,Other,Self-pay,Manila
+PAT01033,70,Other,Private,Jakarta
+PAT01034,30,Female,Private,Jakarta
+PAT01035,6,Other,Private,Singapore
+PAT01036,71,Other,Public,Bangkok
+PAT01037,86,Female,Self-pay,Singapore
+PAT01038,1,Male,Self-pay,Manila
+PAT01039,41,Male,Private,Manila
+PAT01040,79,Male,Private,Manila
+PAT01041,67,Female,Private,Kuala Lumpur
+PAT01042,82,Other,Self-pay,Singapore
+PAT01043,39,Other,Other,Kuala Lumpur
+PAT01044,35,Male,Public,Bangkok
+PAT01045,68,Other,Private,Kuala Lumpur
+PAT01046,14,Male,Public,Manila
+PAT01047,22,Other,Private,Singapore
+PAT01048,57,Male,Public,Singapore
+PAT01049,64,Male,Private,Kuala Lumpur
+PAT01050,11,Female,Private,Bangkok
+PAT01051,48,Male,Private,Bangkok
+PAT01052,35,Female,Private,Kuala Lumpur
+PAT01053,48,Female,Other,Bangkok
+PAT01054,92,Female,Other,Bangkok
+PAT01055,7,Other,Public,Jakarta
+PAT01056,95,Female,Private,Jakarta
+PAT01057,43,Other,Other,Singapore
+PAT01058,74,Other,Self-pay,Kuala Lumpur
+PAT01059,40,Female,Public,Jakarta
+PAT01060,29,Male,Self-pay,Singapore
+PAT01061,73,Male,Public,Jakarta
+PAT01062,66,Male,Public,Singapore
+PAT01063,13,Other,Self-pay,Bangkok
+PAT01064,67,Male,Self-pay,Singapore
+PAT01065,72,Male,Other,Singapore
+PAT01066,37,Male,Private,Bangkok
+PAT01067,88,Other,Other,Kuala Lumpur
+PAT01068,61,Male,Private,Kuala Lumpur
+PAT01069,32,Male,Self-pay,Kuala Lumpur
+PAT01070,1,Other,Public,Kuala Lumpur
+PAT01071,64,Other,Public,Bangkok
+PAT01072,20,Other,Other,Bangkok
+PAT01073,72,Other,Other,Kuala Lumpur
+PAT01074,50,Male,Other,Bangkok
+PAT01075,44,Other,Private,Bangkok
+PAT01076,15,Female,Public,Jakarta
+PAT01077,68,Female,Other,Jakarta
+PAT01078,15,Male,Self-pay,Manila
+PAT01079,40,Other,Public,Jakarta
+PAT01080,80,Male,Other,Kuala Lumpur
+PAT01081,88,Male,Other,Jakarta
+PAT01082,94,Male,Private,Manila
+PAT01083,91,Female,Other,Bangkok
+PAT01084,53,Male,Other,Singapore
+PAT01085,19,Male,Self-pay,Jakarta
+PAT01086,80,Male,Self-pay,Bangkok
+PAT01087,76,Male,Private,Kuala Lumpur
+PAT01088,95,Female,Other,Manila
+PAT01089,62,Other,Other,Manila
+PAT01090,13,Male,Other,Manila
+PAT01091,48,Female,Self-pay,Singapore
+PAT01092,43,Male,Public,Jakarta
+PAT01093,80,Male,Private,Jakarta
+PAT01094,37,Female,Private,Bangkok
+PAT01095,31,Female,Other,Manila
+PAT01096,7,Female,Self-pay,Kuala Lumpur
+PAT01097,80,Male,Self-pay,Jakarta
+PAT01098,72,Other,Public,Bangkok
+PAT01099,3,Other,Other,Bangkok
+PAT01100,41,Male,Private,Bangkok
+PAT01101,46,Other,Public,Kuala Lumpur
+PAT01102,45,Female,Other,Manila
+PAT01103,88,Other,Public,Singapore
+PAT01104,14,Male,Public,Jakarta
+PAT01105,29,Other,Public,Bangkok
+PAT01106,17,Other,Private,Singapore
+PAT01107,23,Male,Public,Jakarta
+PAT01108,87,Female,Other,Jakarta
+PAT01109,90,Male,Self-pay,Bangkok
+PAT01110,4,Other,Private,Singapore
+PAT01111,60,Other,Public,Kuala Lumpur
+PAT01112,22,Other,Private,Kuala Lumpur
+PAT01113,18,Female,Public,Bangkok
+PAT01114,28,Male,Other,Kuala Lumpur
+PAT01115,18,Female,Private,Jakarta
+PAT01116,47,Other,Private,Bangkok
+PAT01117,95,Other,Public,Bangkok
+PAT01118,56,Female,Public,Singapore
+PAT01119,69,Male,Public,Manila
+PAT01120,47,Other,Public,Singapore
+PAT01121,1,Other,Self-pay,Singapore
+PAT01122,8,Male,Other,Singapore
+PAT01123,25,Female,Other,Kuala Lumpur
+PAT01124,23,Other,Private,Manila
+PAT01125,80,Other,Other,Kuala Lumpur
+PAT01126,80,Male,Self-pay,Bangkok
+PAT01127,81,Other,Public,Jakarta
+PAT01128,61,Female,Public,Singapore
+PAT01129,53,Male,Self-pay,Jakarta
+PAT01130,62,Female,Private,Singapore
+PAT01131,39,Other,Public,Jakarta
+PAT01132,64,Other,Other,Jakarta
+PAT01133,76,Other,Self-pay,Jakarta
+PAT01134,73,Male,Self-pay,Kuala Lumpur
+PAT01135,58,Female,Other,Bangkok
+PAT01136,5,Female,Other,Jakarta
+PAT01137,69,Male,Other,Kuala Lumpur
+PAT01138,35,Other,Private,Jakarta
+PAT01139,71,Female,Other,Singapore
+PAT01140,51,Other,Self-pay,Manila
+PAT01141,84,Female,Self-pay,Bangkok
+PAT01142,32,Male,Other,Kuala Lumpur
+PAT01143,89,Female,Public,Bangkok
+PAT01144,81,Male,Private,Bangkok
+PAT01145,31,Male,Public,Bangkok
+PAT01146,46,Female,Private,Singapore
+PAT01147,51,Male,Private,Manila
+PAT01148,73,Other,Other,Manila
+PAT01149,66,Other,Other,Manila
+PAT01150,81,Female,Private,Manila
+PAT01151,35,Other,Private,Manila
+PAT01152,48,Other,Self-pay,Bangkok
+PAT01153,41,Other,Other,Singapore
+PAT01154,87,Male,Other,Jakarta
+PAT01155,29,Other,Public,Kuala Lumpur
+PAT01156,56,Male,Public,Kuala Lumpur
+PAT01157,11,Female,Self-pay,Manila
+PAT01158,81,Female,Private,Manila
+PAT01159,36,Other,Public,Jakarta
+PAT01160,32,Female,Public,Bangkok
+PAT01161,55,Male,Private,Singapore
+PAT01162,47,Other,Private,Kuala Lumpur
+PAT01163,81,Female,Self-pay,Manila
+PAT01164,51,Male,Public,Jakarta
+PAT01165,49,Female,Self-pay,Jakarta
+PAT01166,10,Male,Self-pay,Jakarta
+PAT01167,2,Female,Private,Kuala Lumpur
+PAT01168,38,Other,Public,Manila
+PAT01169,95,Female,Self-pay,Bangkok
+PAT01170,88,Other,Self-pay,Bangkok
+PAT01171,60,Other,Private,Kuala Lumpur
+PAT01172,60,Other,Private,Bangkok
+PAT01173,37,Other,Self-pay,Manila
+PAT01174,17,Female,Private,Bangkok
+PAT01175,0,Other,Private,Jakarta
+PAT01176,32,Male,Private,Kuala Lumpur
+PAT01177,30,Other,Private,Jakarta
+PAT01178,18,Other,Self-pay,Kuala Lumpur
+PAT01179,24,Male,Private,Bangkok
+PAT01180,2,Male,Private,Singapore
+PAT01181,58,Female,Self-pay,Singapore
+PAT01182,89,Female,Private,Bangkok
+PAT01183,66,Male,Public,Kuala Lumpur
+PAT01184,43,Other,Other,Jakarta
+PAT01185,40,Male,Public,Jakarta
+PAT01186,29,Male,Self-pay,Jakarta
+PAT01187,13,Female,Private,Bangkok
+PAT01188,57,Male,Public,Kuala Lumpur
+PAT01189,54,Male,Public,Bangkok
+PAT01190,0,Other,Other,Kuala Lumpur
+PAT01191,39,Other,Private,Kuala Lumpur
+PAT01192,26,Male,Private,Jakarta
+PAT01193,16,Other,Self-pay,Manila
+PAT01194,67,Male,Public,Kuala Lumpur
+PAT01195,50,Other,Self-pay,Jakarta
+PAT01196,60,Male,Private,Singapore
+PAT01197,68,Female,Self-pay,Singapore
+PAT01198,94,Male,Public,Bangkok
+PAT01199,77,Female,Other,Bangkok
+PAT01200,59,Female,Public,Kuala Lumpur
+PAT01201,84,Other,Self-pay,Bangkok
+PAT01202,45,Other,Self-pay,Kuala Lumpur
+PAT01203,94,Female,Private,Kuala Lumpur
+PAT01204,73,Other,Public,Jakarta
+PAT01205,62,Female,Private,Kuala Lumpur
+PAT01206,86,Female,Other,Manila
+PAT01207,49,Other,Other,Jakarta
+PAT01208,69,Female,Other,Kuala Lumpur
+PAT01209,27,Other,Public,Jakarta
+PAT01210,92,Other,Self-pay,Bangkok
+PAT01211,59,Female,Public,Kuala Lumpur
+PAT01212,75,Female,Self-pay,Manila
+PAT01213,44,Other,Private,Jakarta
+PAT01214,83,Male,Self-pay,Bangkok
+PAT01215,7,Male,Self-pay,Manila
+PAT01216,10,Male,Other,Jakarta
+PAT01217,48,Male,Private,Singapore
+PAT01218,70,Other,Private,Bangkok
+PAT01219,77,Male,Self-pay,Singapore
+PAT01220,42,Female,Public,Jakarta
+PAT01221,62,Male,Public,Manila
+PAT01222,53,Other,Self-pay,Jakarta
+PAT01223,92,Female,Other,Bangkok
+PAT01224,62,Male,Self-pay,Jakarta
+PAT01225,40,Other,Other,Kuala Lumpur
+PAT01226,93,Male,Public,Kuala Lumpur
+PAT01227,10,Female,Private,Jakarta
+PAT01228,94,Female,Self-pay,Singapore
+PAT01229,14,Male,Private,Jakarta
+PAT01230,27,Male,Public,Jakarta
+PAT01231,78,Other,Public,Manila
+PAT01232,70,Male,Other,Singapore
+PAT01233,93,Other,Self-pay,Manila
+PAT01234,71,Female,Private,Jakarta
+PAT01235,61,Male,Private,Bangkok
+PAT01236,33,Female,Public,Jakarta
+PAT01237,0,Male,Other,Kuala Lumpur
+PAT01238,11,Female,Public,Manila
+PAT01239,28,Male,Other,Kuala Lumpur
+PAT01240,3,Male,Public,Singapore
+PAT01241,48,Female,Private,Bangkok
+PAT01242,74,Female,Private,Bangkok
+PAT01243,92,Male,Other,Manila
+PAT01244,47,Other,Public,Jakarta
+PAT01245,84,Female,Private,Singapore
+PAT01246,94,Male,Private,Singapore
+PAT01247,82,Female,Private,Jakarta
+PAT01248,44,Other,Public,Kuala Lumpur
+PAT01249,31,Male,Other,Manila
+PAT01250,93,Other,Private,Singapore
+PAT01251,23,Female,Private,Manila
+PAT01252,39,Female,Private,Kuala Lumpur
+PAT01253,7,Male,Other,Singapore
+PAT01254,76,Male,Private,Kuala Lumpur
+PAT01255,62,Other,Private,Singapore
+PAT01256,8,Other,Private,Jakarta
+PAT01257,21,Other,Private,Kuala Lumpur
+PAT01258,53,Male,Public,Jakarta
+PAT01259,51,Male,Self-pay,Jakarta
+PAT01260,76,Male,Public,Singapore
+PAT01261,25,Female,Public,Singapore
+PAT01262,88,Male,Public,Singapore
+PAT01263,42,Male,Private,Singapore
+PAT01264,78,Female,Other,Singapore
+PAT01265,22,Female,Self-pay,Kuala Lumpur
+PAT01266,3,Male,Other,Jakarta
+PAT01267,5,Male,Private,Kuala Lumpur
+PAT01268,35,Other,Other,Kuala Lumpur
+PAT01269,91,Male,Public,Jakarta
+PAT01270,4,Other,Self-pay,Jakarta
+PAT01271,35,Male,Other,Kuala Lumpur
+PAT01272,10,Female,Self-pay,Kuala Lumpur
+PAT01273,89,Female,Other,Jakarta
+PAT01274,64,Other,Private,Singapore
+PAT01275,73,Male,Public,Jakarta
+PAT01276,68,Female,Other,Manila
+PAT01277,63,Male,Public,Kuala Lumpur
+PAT01278,74,Other,Other,Singapore
+PAT01279,0,Male,Self-pay,Bangkok
+PAT01280,83,Female,Other,Singapore
+PAT01281,71,Female,Private,Singapore
+PAT01282,70,Other,Other,Singapore
+PAT01283,37,Other,Public,Manila
+PAT01284,76,Other,Private,Manila
+PAT01285,36,Other,Public,Jakarta
+PAT01286,4,Female,Other,Bangkok
+PAT01287,87,Female,Self-pay,Bangkok
+PAT01288,22,Female,Other,Bangkok
+PAT01289,9,Female,Other,Jakarta
+PAT01290,59,Other,Private,Manila
+PAT01291,22,Other,Public,Bangkok
+PAT01292,82,Female,Other,Singapore
+PAT01293,42,Other,Private,Kuala Lumpur
+PAT01294,0,Male,Public,Manila
+PAT01295,91,Female,Other,Jakarta
+PAT01296,49,Other,Other,Kuala Lumpur
+PAT01297,25,Other,Private,Manila
+PAT01298,65,Male,Other,Bangkok
+PAT01299,50,Other,Public,Jakarta
+PAT01300,2,Male,Public,Jakarta
+PAT01301,72,Other,Private,Singapore
+PAT01302,38,Male,Self-pay,Kuala Lumpur
+PAT01303,67,Other,Public,Jakarta
+PAT01304,85,Female,Public,Manila
+PAT01305,58,Female,Self-pay,Kuala Lumpur
+PAT01306,64,Other,Other,Singapore
+PAT01307,24,Female,Self-pay,Jakarta
+PAT01308,22,Female,Other,Manila
+PAT01309,39,Other,Other,Jakarta
+PAT01310,81,Female,Self-pay,Kuala Lumpur
+PAT01311,50,Male,Self-pay,Bangkok
+PAT01312,33,Female,Other,Bangkok
+PAT01313,74,Female,Private,Kuala Lumpur
+PAT01314,81,Other,Public,Manila
+PAT01315,86,Female,Other,Jakarta
+PAT01316,28,Female,Private,Singapore
+PAT01317,68,Other,Other,Jakarta
+PAT01318,56,Other,Private,Manila
+PAT01319,43,Female,Other,Kuala Lumpur
+PAT01320,38,Other,Public,Jakarta
+PAT01321,10,Male,Self-pay,Bangkok
+PAT01322,26,Other,Private,Bangkok
+PAT01323,52,Female,Private,Manila
+PAT01324,85,Other,Private,Singapore
+PAT01325,83,Male,Other,Jakarta
+PAT01326,18,Other,Private,Jakarta
+PAT01327,65,Male,Other,Singapore
+PAT01328,8,Other,Private,Bangkok
+PAT01329,64,Male,Public,Singapore
+PAT01330,32,Female,Other,Jakarta
+PAT01331,43,Other,Public,Kuala Lumpur
+PAT01332,68,Other,Private,Singapore
+PAT01333,40,Female,Other,Manila
+PAT01334,77,Male,Other,Kuala Lumpur
+PAT01335,51,Male,Other,Kuala Lumpur
+PAT01336,95,Male,Private,Manila
+PAT01337,61,Other,Other,Manila
+PAT01338,28,Other,Private,Singapore
+PAT01339,74,Female,Self-pay,Kuala Lumpur
+PAT01340,39,Other,Self-pay,Bangkok
+PAT01341,51,Male,Public,Bangkok
+PAT01342,13,Other,Private,Manila
+PAT01343,11,Other,Private,Jakarta
+PAT01344,55,Male,Private,Singapore
+PAT01345,17,Male,Private,Manila
+PAT01346,95,Male,Self-pay,Singapore
+PAT01347,82,Other,Public,Singapore
+PAT01348,67,Male,Public,Bangkok
+PAT01349,70,Female,Other,Bangkok
+PAT01350,57,Male,Private,Singapore
+PAT01351,5,Female,Self-pay,Singapore
+PAT01352,37,Male,Self-pay,Jakarta
+PAT01353,47,Female,Self-pay,Kuala Lumpur
+PAT01354,87,Female,Private,Bangkok
+PAT01355,21,Other,Private,Jakarta
+PAT01356,47,Female,Other,Jakarta
+PAT01357,33,Male,Other,Jakarta
+PAT01358,12,Other,Private,Kuala Lumpur
+PAT01359,9,Other,Self-pay,Kuala Lumpur
+PAT01360,35,Male,Other,Bangkok
+PAT01361,7,Female,Public,Jakarta
+PAT01362,6,Other,Other,Jakarta
+PAT01363,33,Other,Private,Jakarta
+PAT01364,19,Male,Other,Kuala Lumpur
+PAT01365,53,Female,Self-pay,Manila
+PAT01366,1,Female,Other,Jakarta
+PAT01367,28,Female,Public,Bangkok
+PAT01368,43,Female,Public,Manila
+PAT01369,92,Other,Other,Manila
+PAT01370,60,Female,Self-pay,Bangkok
+PAT01371,84,Female,Self-pay,Bangkok
+PAT01372,32,Other,Public,Jakarta
+PAT01373,43,Other,Public,Bangkok
+PAT01374,40,Female,Other,Kuala Lumpur
+PAT01375,85,Male,Private,Bangkok
+PAT01376,92,Male,Self-pay,Singapore
+PAT01377,92,Male,Private,Manila
+PAT01378,72,Other,Private,Kuala Lumpur
+PAT01379,48,Other,Public,Bangkok
+PAT01380,51,Other,Other,Singapore
+PAT01381,94,Female,Other,Singapore
+PAT01382,27,Female,Public,Manila
+PAT01383,33,Male,Private,Manila
+PAT01384,86,Female,Self-pay,Kuala Lumpur
+PAT01385,37,Male,Private,Singapore
+PAT01386,22,Female,Self-pay,Manila
+PAT01387,53,Other,Private,Manila
+PAT01388,31,Female,Public,Singapore
+PAT01389,85,Female,Private,Bangkok
+PAT01390,87,Female,Self-pay,Kuala Lumpur
+PAT01391,29,Female,Public,Bangkok
+PAT01392,50,Male,Other,Jakarta
+PAT01393,94,Male,Public,Singapore
+PAT01394,71,Other,Public,Kuala Lumpur
+PAT01395,20,Female,Self-pay,Jakarta
+PAT01396,56,Male,Self-pay,Bangkok
+PAT01397,59,Male,Private,Singapore
+PAT01398,62,Male,Private,Manila
+PAT01399,2,Other,Public,Bangkok
+PAT01400,28,Female,Self-pay,Manila
+PAT01401,82,Male,Private,Manila
+PAT01402,23,Other,Public,Singapore
+PAT01403,28,Other,Private,Singapore
+PAT01404,30,Male,Other,Bangkok
+PAT01405,17,Male,Private,Singapore
+PAT01406,14,Other,Other,Singapore
+PAT01407,33,Male,Private,Jakarta
+PAT01408,83,Other,Public,Manila
+PAT01409,0,Female,Private,Bangkok
+PAT01410,27,Male,Private,Jakarta
+PAT01411,5,Female,Public,Singapore
+PAT01412,53,Female,Self-pay,Kuala Lumpur
+PAT01413,24,Male,Private,Bangkok
+PAT01414,76,Female,Self-pay,Singapore
+PAT01415,56,Male,Private,Jakarta
+PAT01416,75,Male,Private,Singapore
+PAT01417,60,Male,Private,Kuala Lumpur
+PAT01418,42,Other,Public,Kuala Lumpur
+PAT01419,82,Other,Self-pay,Bangkok
+PAT01420,45,Male,Public,Manila
+PAT01421,91,Female,Self-pay,Singapore
+PAT01422,95,Other,Other,Bangkok
+PAT01423,56,Female,Other,Bangkok
+PAT01424,64,Male,Private,Manila
+PAT01425,24,Male,Private,Manila
+PAT01426,78,Female,Other,Singapore
+PAT01427,64,Male,Private,Bangkok
+PAT01428,86,Female,Private,Jakarta
+PAT01429,25,Female,Other,Singapore
+PAT01430,75,Male,Other,Kuala Lumpur
+PAT01431,45,Female,Other,Manila
+PAT01432,17,Other,Public,Jakarta
+PAT01433,16,Female,Other,Kuala Lumpur
+PAT01434,53,Male,Public,Kuala Lumpur
+PAT01435,30,Other,Self-pay,Manila
+PAT01436,9,Female,Other,Kuala Lumpur
+PAT01437,41,Other,Self-pay,Singapore
+PAT01438,62,Other,Other,Jakarta
+PAT01439,30,Other,Private,Manila
+PAT01440,91,Female,Private,Singapore
+PAT01441,74,Other,Private,Kuala Lumpur
+PAT01442,49,Other,Private,Jakarta
+PAT01443,89,Other,Self-pay,Singapore
+PAT01444,41,Female,Private,Bangkok
+PAT01445,13,Other,Self-pay,Kuala Lumpur
+PAT01446,3,Female,Private,Singapore
+PAT01447,90,Male,Private,Kuala Lumpur
+PAT01448,92,Male,Public,Manila
+PAT01449,70,Male,Self-pay,Manila
+PAT01450,9,Male,Other,Jakarta
+PAT01451,28,Female,Other,Jakarta
+PAT01452,3,Male,Private,Manila
+PAT01453,4,Other,Private,Singapore
+PAT01454,23,Male,Self-pay,Bangkok
+PAT01455,54,Female,Self-pay,Bangkok
+PAT01456,6,Other,Public,Bangkok
+PAT01457,94,Female,Self-pay,Kuala Lumpur
+PAT01458,43,Male,Public,Bangkok
+PAT01459,25,Male,Public,Bangkok
+PAT01460,49,Male,Self-pay,Manila
+PAT01461,75,Other,Public,Singapore
+PAT01462,30,Male,Private,Bangkok
+PAT01463,4,Other,Self-pay,Manila
+PAT01464,4,Female,Self-pay,Kuala Lumpur
+PAT01465,81,Other,Private,Bangkok
+PAT01466,10,Male,Public,Singapore
+PAT01467,61,Female,Other,Bangkok
+PAT01468,36,Female,Other,Bangkok
+PAT01469,74,Other,Other,Singapore
+PAT01470,5,Male,Self-pay,Singapore
+PAT01471,86,Male,Private,Bangkok
+PAT01472,67,Female,Other,Kuala Lumpur
+PAT01473,43,Male,Private,Jakarta
+PAT01474,19,Other,Public,Singapore
+PAT01475,93,Female,Other,Manila
+PAT01476,28,Male,Private,Jakarta
+PAT01477,47,Male,Other,Manila
+PAT01478,37,Other,Private,Singapore
+PAT01479,22,Female,Other,Kuala Lumpur
+PAT01480,39,Male,Self-pay,Bangkok
+PAT01481,14,Other,Private,Bangkok
+PAT01482,0,Female,Private,Bangkok
+PAT01483,27,Other,Other,Manila
+PAT01484,10,Other,Public,Manila
+PAT01485,39,Other,Private,Singapore
+PAT01486,82,Male,Private,Kuala Lumpur
+PAT01487,15,Other,Self-pay,Manila
+PAT01488,0,Other,Private,Jakarta
+PAT01489,10,Other,Self-pay,Manila
+PAT01490,48,Male,Private,Jakarta
+PAT01491,26,Male,Public,Singapore
+PAT01492,46,Male,Public,Jakarta
+PAT01493,2,Female,Self-pay,Manila
+PAT01494,31,Other,Private,Bangkok
+PAT01495,39,Other,Private,Singapore
+PAT01496,41,Male,Self-pay,Kuala Lumpur
+PAT01497,52,Female,Private,Manila
+PAT01498,74,Male,Private,Manila
+PAT01499,44,Male,Public,Bangkok
+PAT01500,80,Male,Private,Singapore
